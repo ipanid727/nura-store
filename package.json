@@ -1,0 +1,22 @@
+{
+  "name": "nura-store-erp-vercel-supabase",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Nura Store ERP Online Ready - Vercel + Supabase PostgreSQL, auto database setup, POS, inventory, warehouse, sales, purchases and reports.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@vercel/postgres": "latest",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "next": "latest",
+    "pg": "^8.13.1",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}
